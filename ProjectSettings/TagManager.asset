@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player1
+  - Player2
+  - Player3
+  - Player4
+  - Butterfly
+  - Flower
+  - Floor1
+  - Floor2
+  - PlayerOnly
+  - Fence
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 4221731929
+    locked: 0
+  - name: Collider
+    uniqueID: 3307484695
+    locked: 0
+  - name: Player
+    uniqueID: 1320541053
+    locked: 0
+  - name: Collider2
+    uniqueID: 3201463055
+    locked: 0
+  - name: OnTop
+    uniqueID: 2048408363
+    locked: 0
+  - name: UI
+    uniqueID: 4203269667
+    locked: 0
+  m_RenderingLayers:
+  - Default

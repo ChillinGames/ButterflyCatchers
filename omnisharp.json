@@ -1,0 +1,13 @@
+        {
+            "FormattingOptions": {
+                "NewLines": {
+                    "NewLinesForBracesInTypes": false,
+                    "NewLinesForBracesInMethods": false,
+                    "NewLinesForBracesInProperties": false,
+                    "NewLinesForBracesInAccessors": false,
+                    "NewLinesForBracesInAnonymousMethods": false,
+                    "NewLinesForBracesInControlBlocks": false,
+                    "NewLinesForBracesInLambdaExpressionBody": false
+                }
+            }
+        }

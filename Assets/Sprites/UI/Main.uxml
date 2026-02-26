@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement style="flex-grow: 1; flex-direction: row; flex-wrap: nowrap; align-items: center; align-content: auto; justify-content: center;">
+        <ui:Button text="Button" style="min-height: 50%;" />
+        <ui:Button text="Button" style="min-height: 50%;" />
+        <ui:Button text="Button" style="min-height: 50%;" />
+    </ui:VisualElement>
+</ui:UXML>
