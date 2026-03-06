@@ -11,6 +11,7 @@ public class PlayerStats : MonoBehaviour {
             _charBase = value;
             if (_currentStats == null) _currentStats = new PlayerRuntimeStats();
             _currentStats.ResetFromBase(_charBase);
+            ApplyMaxTestStats();
             GetComponentInChildren<PlayerObject>().LoadCharBase();
         }
     }
@@ -43,6 +44,7 @@ public class PlayerStats : MonoBehaviour {
     public void ResetCurrentStatsToBase() {
         if (_currentStats == null) _currentStats = new PlayerRuntimeStats();
         _currentStats.ResetFromBase(_charBase);
+        ApplyMaxTestStats();
         GetComponentInChildren<PlayerObject>().LoadCharBase();
     }
 
@@ -59,6 +61,17 @@ public class PlayerStats : MonoBehaviour {
     public void ResetMoney() {
         Money = 0;
         uIScore.UpdateText(Money.ToString());
+    }
+
+    private void ApplyMaxTestStats() {
+        if (_currentStats == null || _charBase == null) return;
+        if (_charBase.characterName != Globals.eCharacterName.Max) return;
+
+        _currentStats.run = 200;
+        _currentStats.swing = 200; //UnityEngine.Random.Range(100, 201);
+        _currentStats.range = 200; //UnityEngine.Random.Range(100, 201);
+        _currentStats.aura = 200;
+        _currentStats.luck = 200; //UnityEngine.Random.Range(0, 201);
     }
 
 

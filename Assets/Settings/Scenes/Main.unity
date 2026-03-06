@@ -62413,6 +62413,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 5166467315503273319, guid: 363ef5ec47113b94ea4756b2f724b77e, type: 3}
+      propertyPath: overflowBarColor.g
+      value: 0.8560481
+      objectReference: {fileID: 0}
     - target: {fileID: 7696669550352654648, guid: 363ef5ec47113b94ea4756b2f724b77e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
